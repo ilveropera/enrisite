@@ -20,10 +20,3 @@ defaults:
       type: "articles"
     values:
       layout: "post"
-      
-plugins:
-  - jekyll-feed
-
-feed:
-  collections:
-    - articles

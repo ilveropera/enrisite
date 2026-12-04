@@ -8,10 +8,10 @@ date_display: "2017"
 # progetto sperimentale di recupero dell’ex magazzino dell'areonautica militare in via del porto fluviale
 
 <br>
-_data della tesi: 2017-07-27_<br>
+_data della tesi di laurea: 2017-07-27_<br>
 _con chiara luchetti_<br>
 _relatori francesco careri, fabrizio finucci_<br>
-_università degli studi roma tre_
+_progettazione urbana, università degli studi roma tre_
 
 ![copertina]({{'/assets/images/porto1.png' | relative_url }})
 
@@ -22,6 +22,9 @@ Il progetto avvalora uno spazio dell’ abitare già consolidato, meticcio e aut
 Proponiamo, agli abitanti attuali e futuri, un’ infrastruttura appropriabile dagli svariati usi e culture che hanno abitato questo luogo, e che incoraggi la grande abilità di trasformazione e intuizione spaziale che questi hanno avuto modo di dimostrarci.
 
 [portofluviale.wordpress.com](portofluviale.wordpress.com)
+
+[articolo]({{ '/articles/un-cortile-che-diventa-CIRCO/' | relative_url }}) all'interno del libro _[CIRCO Un immaginario di città ospitale](https://www.bordeauxedizioni.it/prodotto/circo-un-immaginario-di-citta-ospitale/)_ 
+.
 
 
 {% include pdf-viewer.html url="/assets/docs/portobook.pdf" %}
