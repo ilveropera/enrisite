@@ -21,9 +21,10 @@ Il progetto avvalora uno spazio dell’ abitare già consolidato, meticcio e aut
 
 Proponiamo, agli abitanti attuali e futuri, un’ infrastruttura appropriabile dagli svariati usi e culture che hanno abitato questo luogo, e che incoraggi la grande abilità di trasformazione e intuizione spaziale che questi hanno avuto modo di dimostrarci.
 
-[portofluviale.wordpress.com](portofluviale.wordpress.com)
+[portofluviale.wordpress.com](
+https://portofluviale.wordpress.com)
 
-[articolo]({{ '/articles/un-cortile-che-diventa-CIRCO/' | relative_url }}) all'interno del libro _[CIRCO Un immaginario di città ospitale](https://www.bordeauxedizioni.it/prodotto/circo-un-immaginario-di-citta-ospitale/)_ 
+2021: [articolo]({{ '/articles/un-cortile-che-diventa-CIRCO/' | relative_url }}) all'interno del libro _[CIRCO Un immaginario di città ospitale](https://www.bordeauxedizioni.it/prodotto/circo-un-immaginario-di-citta-ospitale/)_ 
 .
 
 

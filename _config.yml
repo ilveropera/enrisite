@@ -20,3 +20,8 @@ defaults:
       type: "articles"
     values:
       layout: "post"
+plugins:
+  - jekyll-target-blank
+
+target_blank:
+  force_rel: noopener noreferrer

@@ -5,6 +5,6 @@ permalink: /info/
 ---
 
 # info
-mail: enri _chiocciola_ gattini.ninja
+mail: enri _chiocciola_ gattini _punto_ ninja
 
 [feed rss]({{ '/feed.xml' | relative_url }})

@@ -9,4 +9,4 @@ _con francesca_
 
 linea del tempo del processo di recupero di [porto fluviale occupato]({{ '/articles/tesi-porto/' | relative_url }}) in occasione di Open House Roma 2022
 
-![entrata](/assets/images/openhouse.jpg)
+![entrata](/assets/images/openhouse.png)

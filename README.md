@@ -305,3 +305,17 @@ category_order:
 ```
 
 *se un articolo ha una categoria non inclusa in questa lista, essa verrà automaticamente aggiunta in fondo al menu.*
+
+---
+## le immagini
+riduci le immagini e togli metadati
+
+`mogrify -resize "2000x2000>" -quality 85 -strip *.jpg *.jpeg *.png`
+
+---
+## mp4
+
+`<video autoplay loop muted playsinline width="100%">
+  <source src="/assets/images/NOME_ESATTO_DEL_FILE.mp4" type="video/mp4">
+</video>`
+

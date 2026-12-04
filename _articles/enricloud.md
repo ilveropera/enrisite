@@ -8,4 +8,7 @@ date_display: "2020-2022"
 _grazie a fabrizio_
 
 Raspberry Pi 4 Model B con HHD da 256Gb con installato [NextCloudPi](https://nextcloudpi.com/)
-![NCP]({{'/assets/images/wood_raspberry.gif' | relative_url }})
+<video autoplay loop muted playsinline width="100%">
+  <source src="/assets/images/wood_raspberry.mp4" type="video/mp4">
+browser non supporta i video
+</video>

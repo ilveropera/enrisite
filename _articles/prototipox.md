@@ -10,9 +10,21 @@ progetto e costruzione di un modulo abitativo all'interno di [porto fluviale occ
 
 ![3d]({{'/assets/images/porto_3d.png' | relative_url }})
 ![elettrico]({{'/assets/images/porto_elettrico.jpg' | relative_url }})
+![costruzione]({{'/assets/images/porto_tubi.jpg' | relative_url }})
 ![costruzione]({{'/assets/images/porto_costruzione.jpg' | relative_url }})
+<div class="peertube-embed">
+  <iframe src="https://tubocatodico.bida.im/videos/embed/s2Levzoj7R3JJSFJqKy9Rn"
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen></iframe>
+</div>
+
 ![bagno]({{'/assets/images/porto_bagno.jpg' | relative_url }})
-![comodino]({{'/assets/images/porto_comodino.gif' | relative_url }})
+<video autoplay loop muted playsinline width="100%">
+  <source src="/assets/images/porto_comodino.mp4" type="video/mp4">
+  browser non supporta i video
+</video>
+
 ![tutto]({{'/assets/images/porto_tutto.jpg' | relative_url }})
 
 ..e poi come tutte le cose belle, finiscono!

@@ -8,7 +8,12 @@ date_display: "2020"
 _con enrique [OROORA](https://www.orooralab.com/)_
 
 dall'argento dimenticato, con la tecnica della cera persa
-![]({{'/assets/images/gioielli.gif' | relative_url }})
+
+<video autoplay loop muted playsinline width="100%">
+  <source src="/assets/images/gioielli_1.mp4" type="video/mp4">
+browser non supporta i video
+</video>
+
 ![]({{'/assets/images/gioielli_ma.jpg' | relative_url }})
 
 da corde di basso
