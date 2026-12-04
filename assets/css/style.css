@@ -646,34 +646,4 @@ a:hover {
     max-width: 100% !important;
   }
 }
-  /* scritta feed mastodon */
-/* 1. Assicuriamoci che il frame principale non abbia spazio vuoto in alto */
-.mastodon-feed-container {
-  padding-top: 0 !important;
-  position: relative; /* utile per il posizionamento */
-}
 
-/* 2. Il titolo: niente bordi, colore normale, centrato */
-.mastodon-title {
-  text-align: center;
-  font-weight: 700;
-  font-size: 0.8rem;
-  line-height: 1;
-  margin: 0;
-  padding: 0;
-  
-  /* IL TRUCCO: tiriamo su la scritta di -1px (o -2px se serve) 
-     per far toccare i pixel del font esattamente con la linea del bordo */
-  margin-top: -1px; 
-}
-
-/* 3. Link senza sottolineatura */
-.mastodon-title a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.mastodon-title a:hover,
-.mastodon-title a:focus {
-  text-decoration: underline;
-}

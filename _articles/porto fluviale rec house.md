@@ -18,4 +18,4 @@ il progetto è stato inserito tra i progetti meritevoli del bando e ha ricevuto 
 
 le abitanti e gli abitanti sono rientrati in via del porto fluviale 12 come assegnatari di casa popolare a ottobre 2026
 
-[qui altre parole]((/assets/docs/2021 inserire.pdf))
+[qui altre parole](/assets/docs/CEF_619_CHAPITRE 7.pdf)
