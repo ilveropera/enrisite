@@ -21,7 +21,7 @@ progetto e costruzione di un modulo abitativo all'interno di [porto fluviale occ
 
 ![bagno]({{'/assets/images/porto_bagno.jpg' | relative_url }})
 <video autoplay loop muted playsinline width="100%">
-  <source src="/assets/images/porto_comodino.mp4" type="video/mp4">
+  <source src="{{ '/assets/images/porto_comodino.mp4' | relative_url }}" type="video/mp4">
   browser non supporta i video
 </video>
 

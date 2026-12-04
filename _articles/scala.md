@@ -12,7 +12,8 @@ scala realizzata con acciaio, multistrato e castagno dei castelli romani
 ![legno]({{'/assets/images/scala_legno.jpg' | relative_url }})
 
 <video autoplay loop muted playsinline width="100%">
-  <source src="/assets/images/scala_1.mp4" type="video/mp4">
+  <source src="{{ '/assets/images/scala_1.mp4' | relative_url }}"
+ type="video/mp4">
 browser non supporta i video
 </video>
 
