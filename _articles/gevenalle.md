@@ -12,7 +12,7 @@ date_display: "2021-2022"
 printed in PLA but not strong enough  
 printed in resin, with phrozen sonic mini 4k, for the lost wax technique and filled with bronze.
 
-prakes lever are Tektro RL520.
+brakes lever are Tektro RL520.
 
 some little fixing are needed in the _central star_ to fit the _cazzillo_, and the rear support grip could be improved (but still OK).
 

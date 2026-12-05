@@ -16,6 +16,6 @@ al progetto abbiamo lavorato in tanti e tante, ma è importante intanto dire che
 ![cortile]({{'/assets/images/cortileporto.jpg' | relative_url }})
 il progetto è stato inserito tra i progetti meritevoli del bando e ha ricevuto il finanziamento dal fondo PRNN
 
-le abitanti e gli abitanti sono rientrati in via del porto fluviale 12 come assegnatari di casa popolare a ottobre 2026
+le abitanti e gli abitanti sono rientrati in via del porto fluviale 12 con l'assegnazione di una casa popolare a ottobre 2026
 
-[qui altre parole](/assets/docs/CEF_619_CHAPITRE 7.pdf)
+[qui altre parole]({{'/assets/docs/CEF_619_CHAPITRE 7.pdf' | relative_url }})
