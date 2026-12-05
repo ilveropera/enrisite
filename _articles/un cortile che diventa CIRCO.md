@@ -10,4 +10,4 @@ _all'interno del libro [CIRCO Un immaginario di città ospitale](https://www.bor
 scritto dopo l'esperienza di [tesi]({{ '/articles/tesi-porto/' | relative_url }})
 {% include pdf-viewer.html url="/assets/docs/2021-circo-ospitale.pdf" %}
 
-[libro completo]({{'/assets/docs/2021 CIRCO un immaginario di città ospitale.pdf' | relative_url }})
+[libro completo]({{'/assets/docs/2021_CIRCO_un_immaginario_di_città_ospitale.pdf' | relative_url }})
