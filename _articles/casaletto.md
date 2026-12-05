@@ -2,7 +2,7 @@
 title: "casaletto"
 category: "macro"
 date: 2025-12-13 10:00:00 +0200
-date_display: "marzo 2026"
+date_display: "2025"
 ---
 _con la ciurma_
 
