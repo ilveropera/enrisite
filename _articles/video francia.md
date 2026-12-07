@@ -1,6 +1,6 @@
 ---
 title: "our right(s) movie(s)"
-category: "scritto"
+category: "immagini"
 date: 2006-07-15 10:00:00 +0200
 date_display: "luglio 2006"
 ---

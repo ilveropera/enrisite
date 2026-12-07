@@ -47,6 +47,13 @@
     </button>
     <div class="tree-article-list" id="cat-list-{{ cat_slug }}">
       <ul class="tree-article-list-inner">
+        {% if cat == "immagini" %}
+          <li class="tree-article-item">
+            <a href="https://tazzala.tumblr.com" target="_blank" rel="noopener noreferrer" title="tazzala">
+              tazzala
+            </a>
+          </li>
+        {% endif %}
         {% assign cat_articles = site.articles | where: "category", cat | sort: "date" | reverse %}
         {% for art in cat_articles %}
           <li class="tree-article-item {% if page.url == art.url %}active{% endif %}">
