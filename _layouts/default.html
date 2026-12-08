@@ -90,7 +90,7 @@
     })();
   </script>
 </head>
-<body>
+<body{% if page.url == '/' %} class="page-home"{% endif %}>
 
   <!-- Header: logo a sinistra, hamburger a destra -->
   <header class="site-header">

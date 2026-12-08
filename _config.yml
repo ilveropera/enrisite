@@ -3,6 +3,9 @@ description: "enrisite"
 baseurl: "/enrisite"
 url: "https://ilveropera.github.io"
 
+# profilo mastodon: usato dal titolo del feed in home e dal link "altri pensieri"
+mastodon_url: "https://puntarella.party/@enri"
+
 category_order:
   - "macro"
   - "medio"
@@ -21,8 +24,6 @@ defaults:
       type: "articles"
     values:
       layout: "post"
+
 plugins:
   - jekyll-target-blank
-
-target_blank:
-  force_rel: noopener noreferrer

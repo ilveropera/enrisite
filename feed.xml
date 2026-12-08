@@ -11,16 +11,28 @@ permalink: /feed.xml
   <id>{{ '/feed.xml' | absolute_url | xml_escape }}</id>
   <subtitle>{{ site.description | smartify | strip_html | normalize_whitespace | xml_escape }}</subtitle>
 
+  {% comment %}
+    I contenuti degli articoli conservano l'HTML (paragrafi, grassetto, link, immagini, video).
+    Per i lettori di feed i percorsi interni devono essere assoluti: qui vengono
+    prefissati con site.url + baseurl, così img/src e link restano validi fuori dal sito.
+  {% endcomment %}
+  {% assign feed_base = site.url | append: site.baseurl | append: '/' %}
+  {% assign feed_src_from = 'src="' | append: site.baseurl | append: '/' %}
+  {% assign feed_src_to = 'src="' | append: feed_base %}
+  {% assign feed_href_from = 'href="' | append: site.baseurl | append: '/' %}
+  {% assign feed_href_to = 'href="' | append: feed_base %}
+
   {% assign posts = site.articles | sort: "date" | reverse %}
   {% for post in posts limit: 20 %}
+    {% assign feed_html = post.content | replace: feed_src_from, feed_src_to | replace: feed_href_from, feed_href_to %}
     <entry>
       <title type="html">{{ post.title | smartify | strip_html | normalize_whitespace | xml_escape }}</title>
       <link href="{{ post.url | absolute_url | xml_escape }}" rel="alternate" type="text/html" title="{{ post.title | smartify | strip_html | normalize_whitespace | xml_escape }}"/>
       <published>{{ post.date | date_to_xmlschema }}</published>
       <updated>{{ post.date | date_to_xmlschema }}</updated>
       <id>{{ post.url | absolute_url | xml_escape }}</id>
-      {% if post.content %}
-        <content type="html" xml:base="{{ post.url | absolute_url | xml_escape }}">{{ post.content | strip_html | normalize_whitespace | xml_escape }}</content>
+      {% if feed_html != "" %}
+        <content type="html" xml:base="{{ post.url | absolute_url | xml_escape }}">{{ feed_html | xml_escape }}</content>
       {% endif %}
     </entry>
   {% endfor %}

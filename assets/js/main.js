@@ -152,7 +152,7 @@ function loadMastodonFeed() {
           const mediaEl = document.createElement('div');
           mediaEl.className = 'mastodon-media';
           mediaEl.innerHTML = `
-            <div class="video-embed peertube-embed">
+            <div class="video-embed">
               <iframe src="${embedUrl}" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
           `;
@@ -256,15 +256,14 @@ function resolveVideoEmbed(url) {
   const ptMatch = url.match(/^(https?:\/\/[^\/]+)\/(?:w|videos\/watch|videos\/embed)\/([A-Za-z0-9_-]+)/i);
   if (ptMatch) {
     let embed = `${ptMatch[1]}/videos/embed/${ptMatch[2]}`;
-    embed = embed.replace(/grey/gi, 'gray');
     if (!embed.includes('color=')) {
       embed += (embed.includes('?') ? '&' : '?') + 'color=808080';
     }
     return embed;
   }
 
-  // 3. YouTube (supporta watch?v=, embed/, youtu.be/ e live/)
-  const ytMatch = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|live\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/i);
+  // 3. YouTube (supporta watch?v=, embed/, live/, shorts/ e youtu.be/)
+  const ytMatch = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|live\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/i);
   if (ytMatch && ytMatch[1]) {
     return `https://www.youtube.com/embed/${ytMatch[1]}`;
   }

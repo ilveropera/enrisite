@@ -1,5 +1,5 @@
 {% comment %}
-  Componente per incorporare video responsive (PeerTube, Vimeo, YouTube inclusi i live)
+  Componente per incorporare video responsive (PeerTube, Vimeo, YouTube inclusi live e shorts)
   Uso: {% include video-player.html url="URL_DEL_VIDEO" %}
 {% endcomment %}
 {% assign video_url = include.url | default: include.src %}
@@ -15,16 +15,15 @@
 {% elsif video_url contains "watch?v=" %}
   {% assign yt_id = video_url | split: "watch?v=" | last | split: "&" | first %}
   {% assign embed_url = "https://www.youtube.com/embed/" | append: yt_id %}
+{% elsif video_url contains "youtube.com/shorts/" %}
+  {% assign yt_id = video_url | split: "youtube.com/shorts/" | last | split: "?" | first | split: "/" | first %}
+  {% assign embed_url = "https://www.youtube.com/embed/" | append: yt_id %}
 {% elsif video_url contains "/live/" %}
   {% assign yt_id = video_url | split: "/live/" | last | split: "?" | first | split: "/" | first %}
   {% assign embed_url = "https://www.youtube.com/embed/" | append: yt_id %}
 {% elsif video_url contains "youtu.be/" %}
   {% assign yt_id = video_url | split: "youtu.be/" | last | split: "?" | first %}
   {% assign embed_url = "https://www.youtube.com/embed/" | append: yt_id %}
-{% endif %}
-
-{% if embed_url contains "grey" %}
-  {% assign embed_url = embed_url | replace: "grey", "gray" %}
 {% endif %}
 
 {% if video_url contains "/w/" or video_url contains "/videos/" %}
