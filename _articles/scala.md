@@ -19,3 +19,5 @@ browser non supporta i video
 
 ![dettaglio]({{'/assets/images/scala_dettaglio.jpg' | relative_url }})
 ![attacco]({{'/assets/images/scala_attacco.jpg' | relative_url }})
+
+disegni tecnici: [struttura in ferro]({{'/assets/docs/scala_ferro.pdf' | relative_url }}) - [scalini]({{'/assets/docs/scala_scalini.pdf' | relative_url }}) - [mobiletto]({{'/assets/docs/scala_mobiletto.pdf' | relative_url }})

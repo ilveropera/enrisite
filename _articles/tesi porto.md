@@ -31,7 +31,7 @@ https://portofluviale.wordpress.com)
 {% include pdf-viewer.html url="/assets/docs/portobook.pdf" %}
 
 <div class="peertube-embed">
-  <iframe src="https://www.youtube.com/embed/pvfeKZlSK2E" 
+  <iframe src="https://tubocatodico.bida.im/videos/embed/qwTMibR8p8G3U4tAVDuE4i" 
           frameborder="0" 
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
           allowfullscreen></iframe>
