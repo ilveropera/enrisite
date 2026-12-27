@@ -20,8 +20,15 @@ DAJEEEEE
 
 ## marmellata di arance
 arance (1 buccia a scorzette per 7 o 8  arance)  
-mele (1 mela per 7 o 8 arance)   
+mele (1 mela per 7 o 8 arance)
 zucchero (0,8-1 kg per 1 kg di frutta pulita)  
 volendo stecca di cannella e di vaniglia (da togliere)  
 temperatura finale 103 gradi 
 mescolare durante la cottura
+
+## sopaipillas con pebre
+<audio controls preload="metadata">
+  <source src="{{ '/assets/docs/sopaipilla.mp3' | relative_url }}" type="audio/mpeg">
+ non supporta l'audio
+</audio>
+
