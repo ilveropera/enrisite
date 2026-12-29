@@ -136,18 +136,10 @@ function loadMastodonFeed() {
         dateEl.innerHTML = `<a href="${statusUrl}" target="_blank" rel="noopener noreferrer">${dateStr}</a>`;
         postEl.appendChild(dateEl);
 
-        // Contenuto testuale
-        const content = status.content || '';
-        if (content) {
-          const textEl = document.createElement('div');
-          textEl.className = 'mastodon-text';
-          textEl.innerHTML = content;
-          postEl.appendChild(textEl);
-        }
-
         // Estrazione link video (Vimeo, PeerTube, YouTube)
         const embedUrl = extractVideoEmbedUrl(status);
 
+        // Anteprima del video incorporato: sopra il testo (che contiene il link al video)
         if (embedUrl) {
           const mediaEl = document.createElement('div');
           mediaEl.className = 'mastodon-media';
@@ -157,8 +149,19 @@ function loadMastodonFeed() {
             </div>
           `;
           postEl.appendChild(mediaEl);
-        } else if (status.media_attachments && status.media_attachments.length > 0) {
-          // Allegati media Mastodon (Immagini, GIF, Video diretti)
+        }
+
+        // Contenuto testuale (contiene il link al video)
+        const content = status.content || '';
+        if (content) {
+          const textEl = document.createElement('div');
+          textEl.className = 'mastodon-text';
+          textEl.innerHTML = content;
+          postEl.appendChild(textEl);
+        }
+
+        // Allegati media Mastodon (immagini, GIF, video diretti): sotto il testo
+        if (!embedUrl && status.media_attachments && status.media_attachments.length > 0) {
           const mediaEl = document.createElement('div');
           mediaEl.className = 'mastodon-media';
           status.media_attachments.forEach(att => {

@@ -458,7 +458,7 @@ a:hover {
 
 .mastodon-media .peertube-embed,
 .mastodon-media .video-embed {
-  margin-top: 0.75rem;
+  margin: 0.75rem 0;
 }
 
 /* Link homepage "altri pensieri >" posizionato in basso a destra */

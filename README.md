@@ -659,6 +659,7 @@ il contenuto del feed è caricato **dal browser dell'utente** via javascript (`a
 - il testo arriva già in html da mastodon e viene inserito così com'è.
 - allegati: immagini mostrate inline (lazy), `gifv` e video resi con un `<video>` nativo (`autoplay`+`loop`+`muted` per le gif, controlli per i video).
 - link a peertube (`/w/` e `/videos/watch/`), vimeo e youtube (inclusi live e shorts) vengono riconosciuti e trasformati in iframe incorporati (`loading="lazy"`), con l'aggiunta del tema grigio per peertube.
+- **ordine nel post**: se c'è un video incorporato da link, l'anteprima compare **sopra** il testo (quindi sopra il link al video); gli allegati Mastodon (immagini, gif, video diretti) restano **sotto** il testo. l'ordine è deciso in `loadMastodonFeed()`.
 - senza rete, o se l'istanza blocca le richieste, compare "impossibile caricare il feed.".
 - in fondo alla home, `_includes/footer.html` mette il link "altri pensieri >" sempre a `{{ site.mastodon_url }}`.
 
@@ -897,3 +898,4 @@ interventi fatti sul codice del sito, non solo sulla guida:
 4. **lettore pdf**: `.pdf-viewer` ora dichiara `font-family: var(--site-font, monospace)`, quindi pulsanti, contatore e link usano lo stesso font del sito. il testo dentro le pagine del pdf resta il font del documento (è un canvas).
 5. **pulizia video**: rimossi il css morto `.video-facade-*` (`video-facade-container`, `video-play-btn`, `play-icon`, `video-provider-badge`) mai usato dal js, il replace `grey`→`gray` sugli url peertube e la classe duplicata `video-embed peertube-embed` nel feed; aggiunto il supporto **youtube shorts** sia nell'include sia in `main.js`.
 6. **config e markup**: rimosso il blocco `target_blank: force_rel: ...`, che non veniva letto (il plugin usa la chiave `target-blank` e non conosce `force_rel`): era una modifica inattiva. tolti anche i `rel="noopener noreferrer"` scritti a mano su `footer.html` e sul link tazzala in `navigation.html`: in locale il plugin li aggiunge da solo, quindi si duplicavano. il titolo del feed mantiene `rel="me"` (verifica del profilo), a cui il plugin aggiunge `noopener noreferrer` una volta sola.
+7. **ordine nel feed mastodon**: nei post con un video incorporato da link (youtube/peertube/vimeo) l'anteprima ora sta **sopra** il testo e quindi sopra il link al video; gli allegati Mastodon (immagini/gif/video) restano sotto il testo. il margine `.mastodon-media .video-embed` è stato reso simmetrico (0.75rem sopra e sotto).
