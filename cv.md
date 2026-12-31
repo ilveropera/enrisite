@@ -10,5 +10,5 @@ mail: enri _chiocciola_ gattini.ninja
 <br>
 <br>
 [CV](/assets/docs/cv_perini.pdf)
-
+<br>
 [portfolio](/assets/docs/enricoperini_cv+port_ita.pdf)
