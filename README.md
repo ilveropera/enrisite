@@ -133,6 +133,7 @@ slide_url: "https://doc.cisti.org/p/aHAktj1Xab"
 ```
 
 - `slide_url` è il link della presentazione: lo usano l'iframe e il titolo (che apre HedgeDoc in una nuova scheda).
+- in fondo a `_articles/security.md` c'è il sorgente HedgeDoc di `SECURITY.md` dentro un commento HTML (`<!-- ... -->`): non si vede nella pagina, ma si legge nel sorgente HTML (Firefox: `Ctrl+U` o "Visualizza sorgente pagina").
 - la pagina prende la classe `page-slide` sul body; `.slide-embed` riempie lo spazio verticale rimasto senza bordo né margine; il titolo è centrato, nero, 80% (come "il mio feed:"), attaccato alla linea dell'header; la data è grigia a destra, stessa dimensione del titolo e attaccata alla linea; su mobile il titolo va a sinistra e la presentazione occupa tutta l'altezza sotto l'header.
 - il titolo dell'iframe viene da `page.title`; non va ripetuto a mano.
 - per cambiare presentazione modifica `slide_url`; per togliere la sezione elimina il file o cambia `category`.

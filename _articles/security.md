@@ -10,7 +10,8 @@ slide_url: "https://doc.cisti.org/p/aHAktj1Xab"
   <iframe src="{{ page.slide_url }}" title="{{ page.title }}" allowfullscreen></iframe>
 </div>
 
-{% comment %}
+<!--
+backup del 31/12/26
 
 ---
 type: slide
@@ -160,4 +161,4 @@ CALENDARIO: Etar
 [Stremio](https://www.stremio.com/)
 
 con il plugin [torrentio](https://torrentio.org/install/)
-{% endcomment %}
+-->
