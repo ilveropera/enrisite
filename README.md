@@ -71,13 +71,9 @@ date_display: "marzo 2026"
 | `category` | sezione del menu(category_order: di config.yml); se manca, l'articolo non compare nel menu |
 | `date` | ordina articoli e sezioni (l'ora non viene mostrata) |
 | `date_display` | testo libero al posto della data (`"2007-2009"`, `"marzo 2026"`); con `""` la data non compare |
-| `description` | descrizione per meta e anteprime social |
-| `image` | immagine di anteprima social: `/assets/images/foto.jpg` |
-| `video_url` | video di anteprima social (`og:video` / twitter player) |
-| `vimeo_url` / `peertube_url` | alternative a `video_url`, usate se manca |
 
 - `date` si scrive `AAAA-MM-GG HH:MM:SS +0200`.
-- se manca `date_display`, la data appare in inglese (`13 Dec 2025`); scrivila sempre in italiano.
+- se manca `date_display`, la data appare in inglese (`13 Dec 2025`);
 - `layout: post` arriva dai `defaults`: non va aggiunto.
 - obbligatori: `title`, `category`, `date`.
 
