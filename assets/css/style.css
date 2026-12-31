@@ -1,3 +1,82 @@
+/* Font self-hostati (SIL Open Font License, vedi assets/fonts/OFL.txt) */
+@font-face {
+  font-family: "Cascadia Code";
+  src: url("../fonts/cascadia-code-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cascadia Code";
+  src: url("../fonts/cascadia-code-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka";
+  src: url("../fonts/iosevka-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Iosevka";
+  src: url("../fonts/iosevka-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Victor Mono";
+  src: url("../fonts/victor-mono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Victor Mono";
+  src: url("../fonts/victor-mono-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Departure Mono";
+  src: url("../fonts/departure-mono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Commit Mono";
+  src: url("../fonts/commit-mono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Commit Mono";
+  src: url("../fonts/commit-mono-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../fonts/space-grotesk-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../fonts/space-grotesk-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Reset & Global styles */
 * {
   box-sizing: border-box;
@@ -19,18 +98,6 @@ body {
   color: var(--text-color);
   height: 100vh;
   overflow: hidden;
-}
-
-/* Applica il minuscolo solo a elementi di navigazione e controlli */
-.site-header,
-.sidebar,
-.pdf-controls,
-.pdf-footer,
-.mastodon-date,
-.article-meta,
-.feed-loading,
-.sidebar-close {
-  text-transform: lowercase;
 }
 
 /* Links standard (sottolineatura spessa colore acido) */
@@ -319,6 +386,87 @@ a:hover {
   border: 0;
 }
 
+/* Presentazione reveal.js incorporata (HedgeDoc) nella pagina "slide".
+   Stile ripreso dalla home (feed mastodon): titolo-link piccolo e attaccato
+   alla linea dell'header, data grigia a sinistra, slide senza cornice. */
+.page-slide .main-content {
+  padding-top: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-slide .article-container.slide-article {
+  max-width: none;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.page-slide .article-header {
+  position: relative;
+  flex: 0 0 auto;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.page-slide .article-title {
+  margin: 0 0 0.25rem 0;
+  font-size: 80%;
+  font-weight: bold;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+  /* stesso aggancio alla linea dell'header di ".feed-title" */
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
+}
+
+.page-slide .article-title a {
+  color: var(--text-color);
+}
+
+.page-slide .article-meta {
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: var(--text-muted);
+  font-size: 80%;
+  line-height: 1;
+  text-align: right;
+  /* stessa altezza del titolo: il testo tocca la linea dell'header */
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
+}
+
+.page-slide .article-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-slide .slide-embed {
+  position: relative;
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 300px;
+  margin: 0;
+  border: none;
+  background-color: #ffffff;
+}
+
+.page-slide .slide-embed iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 /* ========== PDF.js Viewer (singola pagina, fullscreen) ========== */
 .pdf-viewer {
   display: flex;
@@ -587,6 +735,34 @@ a:hover {
 
   .article-title {
     font-size: 2rem;
+  }
+
+  .page-slide {
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  .page-slide .layout-container {
+    height: calc(100vh - 80px);
+    height: calc(100dvh - 80px);
+    overflow: hidden;
+  }
+
+  .page-slide .main-content {
+    height: 100%;
+    overflow: hidden;
+    padding: 0 1.5rem 1rem;
+  }
+
+  .page-slide .article-title {
+    text-align: left;
+  }
+
+  .page-slide .slide-embed {
+    flex: 1 1 auto;
+    aspect-ratio: auto;
+    min-height: 0;
   }
 
   .pdf-canvas-container {

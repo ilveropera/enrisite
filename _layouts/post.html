@@ -1,9 +1,15 @@
 ---
 layout: default
 ---
-<article class="article-container">
+<article class="article-container{% if page.category == 'slide' %} slide-article{% endif %}">
   <header class="article-header">
-    <h1 class="article-title">{{ page.title }}</h1>
+    <h1 class="article-title">
+      {% if page.category == 'slide' and page.slide_url %}
+        <a href="{{ page.slide_url }}" target="_blank">{{ page.title }}</a>
+      {% else %}
+        {{ page.title }}
+      {% endif %}
+    </h1>
     <div class="article-meta">
       {% include date-display.html %}
     </div>

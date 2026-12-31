@@ -11,6 +11,7 @@ category_order:
   - "medio"
   - "micro"
   - "immagini"
+  - "slide"
   - "scritto"
 
 collections:

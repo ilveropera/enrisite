@@ -44,18 +44,14 @@
     <meta name="twitter:card" content="summary">
   {% endif %}
 
-  <!-- Importazione Google Fonts: 5 Font Nerd Monospace + Space Grotesk -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Inconsolata:wght@200..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Share+Tech+Mono&family=Space+Grotesk:wght@300..700&family=VT323&display=swap" rel="stylesheet">
-
+  <!-- Font self-hostati in assets/fonts/ (nessuna richiesta a Google Fonts) -->
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
   <!-- Script di sessione: inizializza font e colore acido per sessione/ricarica -->
   <script>
     (function() {
       // Font disponibili per il sito
-      const nerdFonts = ['Fira Code', 'Inconsolata', 'JetBrains Mono', 'Share Tech Mono', 'VT323', 'Space Grotesk'];
+      const nerdFonts = ['Cascadia Code', 'Iosevka', 'Victor Mono', 'Departure Mono', 'Commit Mono', 'Space Grotesk'];
       const acidColors = ['#ccff00', '#ff007f', '#00f6ff', '#ff5f00', '#ffff00'];
 
       // Rileva se la pagina è stata ricaricata/aggiornata (Browser Refresh)
@@ -90,7 +86,7 @@
     })();
   </script>
 </head>
-<body{% if page.url == '/' %} class="page-home"{% endif %}>
+<body class="{% if page.url == '/' %}page-home{% elsif page.category == 'slide' %}page-slide{% endif %}">
 
   <!-- Header: logo a sinistra, hamburger a destra -->
   <header class="site-header">
